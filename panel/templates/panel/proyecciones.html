@@ -1,0 +1,43 @@
+{% extends "panel/base.html" %}
+
+{% block title %}Proyecciones - EcoRación{% endblock %}
+
+{% block content %}
+<h1 class="page-title">Proyecciones de Consumo</h1>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Número de gallinas</label>
+                <input type="number" class="form-control" value="150">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Periodo de proyección</label>
+                <div class="input-group">
+                    <input type="number" class="form-control" value="30">
+                    <span class="input-group-text">días</span>
+                </div>
+            </div>
+
+            <button type="button" class="btn btn-ecoracion mb-3">Proyectar insumos</button>
+        </form>
+
+        <div class="card p-3">
+            <h6>Insumos requeridos:</h6>
+            <p class="mb-1">Algas: <strong>75 kg</strong></p>
+            <p class="mb-1">Carbonato: <strong>35 kg</strong></p>
+            <p class="mb-0">Ahorro estimado: <strong class="result-highlight-green">14%</strong></p>
+        </div>
+    </div>
+
+    <div class="col-lg-5 d-flex flex-column justify-content-between">
+        <div></div>
+        <div class="d-flex gap-2">
+            <button type="button" class="btn btn-outline-secondary flex-fill">Exportar PDF</button>
+            <button type="button" class="btn btn-ecoracion flex-fill">Exportar Excel</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
